@@ -1,6 +1,8 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
 
-En mi tiempo libre me gusta...
+Hola! Mi nombre es Federico Joaquín Barberón.
 
-Mi instrucción favorita del manual de intel es...
+En mi tiempo libre me gusta tocar el piano, jugar ajedrez, y aprender nuevas
+cosas.
+
+Mi instrucción favorita del manual de intel es XOR.
